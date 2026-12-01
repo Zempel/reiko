@@ -1,8 +1,8 @@
 [Desktop Entry]
 Name=reiko package manager
-Exec=/home/username/.local/reiko
-Icon=/home/username/.local/reiko48.png
-Description=Please specify the paths manually. 
+Exec=gnome-terminal -e /home/username/Downloads/reiko_v2.bin
+Icon=/home/username/Downloads/reiko_v2.png
+Description=Please specify the paths and terminal manually. 
 Type=Application
 Categories=Utility
 Terminal=true

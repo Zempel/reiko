@@ -1,9 +1,12 @@
 # reiko
-Today I am giving you access to install a toplist of over 120 top linux software packages to your machine.
+Today I am giving you access to install a list of about 120 top linux software packages for your machine.
+
 ## Setup guide
 Download reiko_v0.2.bin from the releases page.
 Then create a new text document, paste the code, correct the paths, save and launch it as trusted.
+
 ### reiko.desktop
+
 ```
 [Desktop Entry]
 Name=reiko package manager
